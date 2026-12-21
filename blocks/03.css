@@ -117,3 +117,16 @@
 
 /* glass object is now a true cutout (transparent webp): no blending tricks, glass keeps its own colour */
 .b3-obj { mix-blend-mode: normal !important; filter: drop-shadow(0 24px 32px rgba(53,25,74,.18)) !important; -webkit-mask-image: none !important; mask-image: none !important; }
+
+/* Rings v2: saturated, visible halo + pulse */
+.b3-stage::before { content: ""; position: absolute; left: 50%; top: 52%; width: 135%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; z-index: 0; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(255,255,255,.95) 0%, rgba(241,235,250,.85) 38%, rgba(128,73,194,.28) 70%, rgba(128,73,194,0) 100%); }
+.b3-ring { border: 1.5px solid rgba(128,73,194,.55) !important;
+  background: radial-gradient(closest-side, rgba(128,73,194,0) 62%, rgba(128,73,194,.16) 92%, rgba(255,255,255,.35) 100%) !important;
+  box-shadow: 0 0 28px rgba(128,73,194,.30), inset 0 0 22px rgba(255,255,255,.55); }
+.b3-ring:nth-child(1) { border-color: rgba(128,73,194,.7) !important; }
+@keyframes b3-pulse { 0% { transform: scale(.72); opacity: 0; } 30% { opacity: .95; } 70% { opacity: .55; } 100% { transform: scale(1.1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .b3-ring { opacity: .6 !important; } }
+/* rings always visible, breathing */
+.b3-ring { opacity: .5; }
+@keyframes b3-pulse { 0%,100% { transform: scale(.94); opacity: .38; } 50% { transform: scale(1.05); opacity: 1; } }
