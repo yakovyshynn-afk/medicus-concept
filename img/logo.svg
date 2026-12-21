@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 88" role="img" aria-label="Медікус, стоматологічний центр">
+  <title>Медікус</title>
+  <style>
+    .m{font:700 54px/1 Geologica,Manrope,Arial,sans-serif;fill:#fff}
+    .w{font:700 60px/1 Geologica,Manrope,Arial,sans-serif;fill:#8049C2;letter-spacing:-1.5px}
+    .s{font:600 11.4px/1 Manrope,Geologica,Arial,sans-serif;fill:#75397A;letter-spacing:2.2px}
+  </style>
+  <rect x="0" y="0" width="66" height="66" rx="13" fill="#8049C2"/>
+  <text class="m" x="33" y="53" text-anchor="middle">М</text>
+  <text class="w" x="72" y="66" textLength="238" lengthAdjust="spacingAndGlyphs">ЕДІКУС</text>
+  <text class="s" x="1" y="85" textLength="309" lengthAdjust="spacing">СТОМАТОЛОГІЧНИЙ ЦЕНТР</text>
+</svg>

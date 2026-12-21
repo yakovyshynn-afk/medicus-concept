@@ -1,0 +1,5 @@
+# Індексація закрита (compliance-audit K6). Рядок 2 з 2 для відкриття: замінити "Disallow: /" на "Disallow:" і додати рядок Sitemap нижче
+User-agent: *
+Disallow: /
+
+# Sitemap: https://yakovyshynn-afk.github.io/medicus-concept/sitemap.xml
