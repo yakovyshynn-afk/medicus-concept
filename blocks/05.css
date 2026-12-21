@@ -114,3 +114,6 @@ html.js .b5.is-seen .b5-tooth img { transform: none; }
 .b5-tooth img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); max-height: none; }
 @media (max-width: 1023px) { .b5-tooth { aspect-ratio: 16 / 11; } }
 @media (max-width: 767px) { .b5-tooth { aspect-ratio: 1 / 1; } }
+
+/* glass tooth: true cutout, sits on the lavender tile with a soft contact shadow */
+.b5-tooth img { mix-blend-mode: normal !important; filter: drop-shadow(0 28px 36px rgba(53,25,74,.20)) !important; -webkit-mask-image: none !important; mask-image: none !important; object-fit: contain !important; }

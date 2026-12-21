@@ -114,3 +114,6 @@
 .b3-cta { grid-column: 2; grid-row: 1 / span 2; margin-left: 0; }
 @media (max-width: 1023px) { .b3-bar { grid-template-columns: minmax(0, 1fr); } .b3-cta { grid-column: 1; grid-row: auto; margin-top: 12px; } .b3-cta .btn { flex: 1; } }
 @media (max-width: 767px) { .b3-note { padding-left: 0; } .b3-cta .btn-round { display: none; } }
+
+/* glass object is now a true cutout (transparent webp): no blending tricks, glass keeps its own colour */
+.b3-obj { mix-blend-mode: normal !important; filter: drop-shadow(0 24px 32px rgba(53,25,74,.18)) !important; -webkit-mask-image: none !important; mask-image: none !important; }
