@@ -376,3 +376,10 @@ html.js.is-ready .hero__media img { transform: none; }
 .site-footer { padding-bottom: var(--section-gap); }
 main > .wrap { display: flex; flex-direction: column; gap: var(--section-gap); }
 main { padding-block: var(--gap) var(--section-gap); }
+
+/* mobile header CTA: one solid dark circle with a white arrow (no inner white disc = no "ring") */
+@media (max-width: 459px) {
+  .hd-cta { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; }
+  .hd-cta .btn__arrow { width: 48px; height: 48px; background: transparent !important; color: #fff !important; box-shadow: none !important; border: 0 !important; }
+  .hd-cta .btn__arrow svg, .hd-cta .btn__arrow .ico { width: 20px; height: 20px; color: #fff; stroke: currentColor; }
+}
